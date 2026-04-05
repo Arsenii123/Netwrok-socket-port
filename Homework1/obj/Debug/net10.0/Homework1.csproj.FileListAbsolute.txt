@@ -1,0 +1,14 @@
+C:\Users\PC\OneDrive\Desktop\Networkprogramming\Homework1\Homework1\bin\Debug\net10.0\Homework1.exe
+C:\Users\PC\OneDrive\Desktop\Networkprogramming\Homework1\Homework1\bin\Debug\net10.0\Homework1.deps.json
+C:\Users\PC\OneDrive\Desktop\Networkprogramming\Homework1\Homework1\bin\Debug\net10.0\Homework1.runtimeconfig.json
+C:\Users\PC\OneDrive\Desktop\Networkprogramming\Homework1\Homework1\bin\Debug\net10.0\Homework1.dll
+C:\Users\PC\OneDrive\Desktop\Networkprogramming\Homework1\Homework1\bin\Debug\net10.0\Homework1.pdb
+C:\Users\PC\OneDrive\Desktop\Networkprogramming\Homework1\Homework1\obj\Debug\net10.0\Homework1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\OneDrive\Desktop\Networkprogramming\Homework1\Homework1\obj\Debug\net10.0\Homework1.AssemblyInfoInputs.cache
+C:\Users\PC\OneDrive\Desktop\Networkprogramming\Homework1\Homework1\obj\Debug\net10.0\Homework1.AssemblyInfo.cs
+C:\Users\PC\OneDrive\Desktop\Networkprogramming\Homework1\Homework1\obj\Debug\net10.0\Homework1.csproj.CoreCompileInputs.cache
+C:\Users\PC\OneDrive\Desktop\Networkprogramming\Homework1\Homework1\obj\Debug\net10.0\Homework1.dll
+C:\Users\PC\OneDrive\Desktop\Networkprogramming\Homework1\Homework1\obj\Debug\net10.0\refint\Homework1.dll
+C:\Users\PC\OneDrive\Desktop\Networkprogramming\Homework1\Homework1\obj\Debug\net10.0\Homework1.pdb
+C:\Users\PC\OneDrive\Desktop\Networkprogramming\Homework1\Homework1\obj\Debug\net10.0\Homework1.genruntimeconfig.cache
+C:\Users\PC\OneDrive\Desktop\Networkprogramming\Homework1\Homework1\obj\Debug\net10.0\ref\Homework1.dll
